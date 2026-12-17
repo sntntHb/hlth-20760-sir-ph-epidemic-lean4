@@ -6,6 +6,7 @@ authors:
   - alias: sntntHb
     name: sntntHb
 repository-code: "https://github.com/sntntHb/hlth-20760-sir-ph-epidemic-lean4"
+doi: "10.5281/zenodo.25316726"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-17"

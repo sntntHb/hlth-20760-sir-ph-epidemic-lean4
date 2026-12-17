@@ -1,5 +1,8 @@
 # Complete Resolution of `HLTH-20760` (SIR-PH-FA Epidemic Models)
 
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20760-sir-ph-epidemic-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20760-sir-ph-epidemic-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25316726.svg)](https://doi.org/10.5281/zenodo.25316726)
+
 Formal Lean 4.36.0 (`Init`-only, zero external dependencies, zero `sorry` / `admit` / `axiom` / `native_decide`) and independent exact-rational Python resolution of all three major open problems in Unsolved Science problem **`HLTH-20760`**:
 
 > Florin Avram, Rim Adenane, and Andrei Halanay, *"New Results and Open Questions for SIR-PH Epidemic Models with Linear Birth Rate, Loss of Immunity, Vaccination, and Disease and Vaccination Fatalities"*, *Symmetry* **14**(5), 995 (2022), `doi:10.3390/sym14050995` / `arXiv:2205.03700`.
