@@ -1,0 +1,34 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20760: SIR-PH-FA and SAIRS-FA Epidemic Models (Sharp Phase-Type Stability Dichotomy at n = 3)",
+  "upload_type": "software",
+  "description": "Standalone zero-import Lean 4.36.0 formal resolution of all three major open problems in Avram, Adenane & Halanay (Symmetry 14(5):995, 2022 / arXiv:2205.03700; Unsolved Science HLTH-20760): (1) unconditional Proposition 2 positivity and endemic equilibrium existence inside the population simplex for all n >= 1; (2) unconditional local asymptotic stability of the 9-parameter 4D SAIRS-FA endemic equilibrium (n = 2); and (3) disproof of general SIR-PH-FA local stability at the sharp threshold n = 3 (5D) via an explicit strictly irreducible counterexample with H4 < 0 and unstable Hopf eigenvalues, accompanied by a pure-stdlib Python exact-rational and RK4 verification suite.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematical epidemiology",
+    "public health",
+    "SIR-PH-FA",
+    "SAIRS-FA",
+    "Routh-Hurwitz stability",
+    "Hopf bifurcation",
+    "HLTH-20760"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2205.03700",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.3390/sym14050995",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

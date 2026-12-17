@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20760: SIR-PH-FA and SAIRS-FA Epidemic Models"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20760-sir-ph-epidemic-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - lean4
+  - formal-verification
+  - mathematical-epidemiology
+  - public-health
+  - sir-ph-fa
+  - sairs-fa
+  - hlth-20760
